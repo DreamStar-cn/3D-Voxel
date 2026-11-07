@@ -1,0 +1,19 @@
+{
+	"rpo.threeDVoxel": "3D Voxel",
+	"rpo.threeDVoxel.GlassPaneBorders": "Glass Pane Borders",
+	"rpo.threeDVoxel.GlassPaneBorders.tooltip": "Adds borders to the glass panes.",
+	"rpo.threeDVoxel.glowingOre": "Glowing Ores",
+	"rpo.threeDVoxel.glowingOre.glowingOre": "Glowing Ores",
+	"rpo.threeDVoxel.glowingOre.glowingOre.tooltip": "Enables the functionality of glowing ores.",
+	"rpo.threeDVoxel.glowingOre.glowingCoalOre": "Glowing Coal Ore",
+	"rpo.threeDVoxel.glowingOre.glowingIronOre": "Glowing Iron Ore",
+	"rpo.threeDVoxel.glowingOre.glowingCopperOre": "Glowing Copper Ore",
+	"rpo.threeDVoxel.glowingOre.glowingGoldOre": "Glowing Gold Ore",
+	"rpo.threeDVoxel.glowingOre.glowingRedstoneOre": "Glowing Redstone Ore",
+	"rpo.threeDVoxel.glowingOre.glowingEmeraldOre": "Glowing Emerald Ore",
+	"rpo.threeDVoxel.glowingOre.glowingLapisOre": "Glowing Lapis Ore",
+	"rpo.threeDVoxel.glowingOre.glowingDiamondOre": "Glowing Diamond Ore",
+	"rpo.threeDVoxel.glowingOre.glowingNetherGoldOre": "Glowing Nether Gold Ore",
+	"rpo.threeDVoxel.glowingOre.glowingNetherGuartzOre": "Glowing Nether Guartz Ore",
+	"rpo.threeDVoxel.glowingOre.glowingGildedBlackstone": "Glowing Gilded Blackstone"
+}

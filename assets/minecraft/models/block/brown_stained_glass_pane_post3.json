@@ -2,7 +2,6 @@
 	"author": "Dream Star",
 	"parent": "minecraft:block/template_glass_pane_post3",
 	"textures": {
-		"edge": "minecraft:block/brown_stained_glass_pane_top",
 		"pane": "minecraft:block/brown_stained_glass",
 		"pane1": "minecraft:block/brown_stained_glass1"
 	}

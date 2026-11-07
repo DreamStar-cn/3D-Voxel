@@ -1,0 +1,103 @@
+{
+	"author": "Dream Star",
+	"multipart": [
+		{
+			"apply": [
+				{ "model": "minecraft:block/icicle_base" },
+				{ "model": "minecraft:block/icicle_base", "y": 90 },
+				{ "model": "minecraft:block/icicle_base", "y": 180 },
+				{ "model": "minecraft:block/icicle_base", "y": 270 }
+			],
+			"when": { "thickness": "base", "vertical_direction": "down" }
+		},
+		{
+			"apply": [
+				{ "model": "minecraft:block/icicle_base", "z": 180 },
+				{ "model": "minecraft:block/icicle_base", "y": 90, "z": 180 },
+				{ "model": "minecraft:block/icicle_base", "y": 180, "z": 180 },
+				{ "model": "minecraft:block/icicle_base", "y": 270, "z": 180 }
+			],
+			"when": { "thickness": "base", "vertical_direction": "up" }
+		},
+		{
+			"apply": [
+				{ "model": "minecraft:block/icicle_frustum" },
+				{ "model": "minecraft:block/icicle_frustum", "y": 90 },
+				{ "model": "minecraft:block/icicle_frustum", "y": 180 },
+				{ "model": "minecraft:block/icicle_frustum", "y": 270 }
+			],
+			"when": { "thickness": "frustum", "vertical_direction": "down" }
+		},
+		{
+			"apply": [
+				{ "model": "minecraft:block/icicle_frustum", "z": 180 },
+				{ "model": "minecraft:block/icicle_frustum", "y": 90, "z": 180 },
+				{ "model": "minecraft:block/icicle_frustum", "y": 180, "z": 180 },
+				{ "model": "minecraft:block/icicle_frustum", "y": 270, "z": 180 }
+			],
+			"when": { "thickness": "frustum", "vertical_direction": "up" }
+		},
+		{
+			"apply": [
+				{ "model": "minecraft:block/icicle_middle" },
+				{ "model": "minecraft:block/icicle_middle", "y": 90 },
+				{ "model": "minecraft:block/icicle_middle", "y": 180 },
+				{ "model": "minecraft:block/icicle_middle", "y": 270 }
+			],
+			"when": { "thickness": "middle", "vertical_direction": "down" }
+		},
+		{
+			"apply": [
+				{ "model": "minecraft:block/icicle_middle", "z": 180 },
+				{ "model": "minecraft:block/icicle_middle", "y": 90, "z": 180 },
+				{ "model": "minecraft:block/icicle_middle", "y": 180, "z": 180 },
+				{ "model": "minecraft:block/icicle_middle", "y": 270, "z": 180 }
+			],
+			"when": { "thickness": "middle", "vertical_direction": "up" }
+		},
+		{
+			"apply": [
+				{ "model": "minecraft:block/icicle_tip" },
+				{ "model": "minecraft:block/icicle_tip", "y": 90 },
+				{ "model": "minecraft:block/icicle_tip", "y": 180 },
+				{ "model": "minecraft:block/icicle_tip", "y": 270 }
+			],
+			"when": { "thickness": "tip", "vertical_direction": "down" }
+		},
+		{
+			"apply": [
+				{ "model": "minecraft:block/icicle_tip", "z": 180 },
+				{ "model": "minecraft:block/icicle_tip", "y": 90, "z": 180 },
+				{ "model": "minecraft:block/icicle_tip", "y": 180, "z": 180 },
+				{ "model": "minecraft:block/icicle_tip", "y": 270, "z": 180 }
+			],
+			"when": { "thickness": "tip", "vertical_direction": "up" }
+		},
+		{
+			"apply": [
+				{ "model": "minecraft:block/icicle_tip_merge" },
+				{ "model": "minecraft:block/icicle_tip_merge", "y": 90 },
+				{ "model": "minecraft:block/icicle_tip_merge", "y": 180 },
+				{ "model": "minecraft:block/icicle_tip_merge", "y": 270 }
+			],
+			"when": { "thickness": "tip_merge", "vertical_direction": "down" }
+		},
+		{
+			"apply": [
+				{ "model": "minecraft:block/icicle_tip_merge", "z": 180 },
+				{ "model": "minecraft:block/icicle_tip_merge", "y": 90, "z": 180 },
+				{ "model": "minecraft:block/icicle_tip_merge", "y": 180, "z": 180 },
+				{ "model": "minecraft:block/icicle_tip_merge", "y": 270, "z": 180 }
+			],
+			"when": { "thickness": "tip_merge", "vertical_direction": "up" }
+		},
+		{
+			"apply": { "model": "minecraft:block/template_icicle_base", "uvlock": true },
+			"when": { "attached": "true", "vertical_direction": "down" }
+		},
+		{
+			"apply": { "model": "minecraft:block/template_icicle_base", "z": 180 },
+			"when": { "attached": "true", "vertical_direction": "up" }
+		}
+	]
+}

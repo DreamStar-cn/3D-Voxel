@@ -1,0 +1,19 @@
+{
+	"rpo.threeDVoxel": "三维体素",
+	"rpo.threeDVoxel.GlassPaneBorders": "玻璃板包边",
+	"rpo.threeDVoxel.GlassPaneBorders.tooltip": "为玻璃板添加包边。",
+	"rpo.threeDVoxel.glowingOre": "矿石发光",
+	"rpo.threeDVoxel.glowingOre.glowingOre": "矿石发光",
+	"rpo.threeDVoxel.glowingOre.glowingOre.tooltip": "启用矿石发光功能。",
+	"rpo.threeDVoxel.glowingOre.glowingCoalOre": "煤矿石发光",
+	"rpo.threeDVoxel.glowingOre.glowingIronOre": "铁矿石发光",
+	"rpo.threeDVoxel.glowingOre.glowingCopperOre": "铜矿石发光",
+	"rpo.threeDVoxel.glowingOre.glowingGoldOre": "金矿石发光",
+	"rpo.threeDVoxel.glowingOre.glowingRedstoneOre": "红石矿石发光",
+	"rpo.threeDVoxel.glowingOre.glowingEmeraldOre": "绿宝石矿石发光",
+	"rpo.threeDVoxel.glowingOre.glowingLapisOre": "青金石矿石发光",
+	"rpo.threeDVoxel.glowingOre.glowingDiamondOre": "钻石矿石发光",
+	"rpo.threeDVoxel.glowingOre.glowingNetherGoldOre": "下界金矿石发光",
+	"rpo.threeDVoxel.glowingOre.glowingNetherGuartzOre": "下界石英矿石发光",
+	"rpo.threeDVoxel.glowingOre.glowingGildedBlackstone": "镶金黑石发光"
+}

@@ -1,0 +1,22 @@
+{
+	"id": "threeDVoxel",
+	"version": 13,
+	"capabilities": [ "FileFilter", "DirFilter" ],
+	"conf": {
+		"GlassPaneBorders": true,
+		"glowingOre": {
+			"glowingOre": true,
+			"glowingCoalOre": false,
+			"glowingIronOre": true,
+			"glowingCopperOre": true,
+			"glowingGoldOre": true,
+			"glowingRedstoneOre": true,
+			"glowingEmeraldOre": true,
+			"glowingLapisOre": true,
+			"glowingDiamondOre": true,
+			"glowingNetherGoldOre": true,
+			"glowingNetherGuartzOre": true,
+			"glowingGildedBlackstone": true
+		}
+	}
+}

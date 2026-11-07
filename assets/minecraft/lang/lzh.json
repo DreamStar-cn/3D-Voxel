@@ -1,0 +1,19 @@
+{
+	"rpo.threeDVoxel": "立方",
+	"rpo.threeDVoxel.GlassPaneBorders": "琉璃嵌板之邊",
+	"rpo.threeDVoxel.GlassPaneBorders.tooltip": "添邊於琉璃嵌板。",
+	"rpo.threeDVoxel.glowingOre": "礦耀",
+	"rpo.threeDVoxel.glowingOre.glowingOre": "礦耀",
+	"rpo.threeDVoxel.glowingOre.glowingOre.tooltip": "啟礦之耀。",
+	"rpo.threeDVoxel.glowingOre.glowingCoalOre": "石炭礦之耀",
+	"rpo.threeDVoxel.glowingOre.glowingIronOre": "鐵礦之耀",
+	"rpo.threeDVoxel.glowingOre.glowingCopperOre": "銅礦之耀",
+	"rpo.threeDVoxel.glowingOre.glowingGoldOre": "金礦之耀",
+	"rpo.threeDVoxel.glowingOre.glowingRedstoneOre": "赤石礦之耀",
+	"rpo.threeDVoxel.glowingOre.glowingEmeraldOre": "祖母綠礦之耀",
+	"rpo.threeDVoxel.glowingOre.glowingLapisOre": "群青礦之耀",
+	"rpo.threeDVoxel.glowingOre.glowingDiamondOre": "金剛石礦之耀",
+	"rpo.threeDVoxel.glowingOre.glowingNetherGoldOre": "焱界金礦之耀",
+	"rpo.threeDVoxel.glowingOre.glowingNetherGuartzOre": "石英礦之耀",
+	"rpo.threeDVoxel.glowingOre.glowingGildedBlackstone": "嵌金墨石之耀"
+}

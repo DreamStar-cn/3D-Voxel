@@ -1,0 +1,4 @@
+{
+	"condition": "glowingOre.glowingOre & glowingOre.glowingLapisOre",
+	"fallback": "assets/minecraft/models/block/lapis_ore_unglowing.json"
+}

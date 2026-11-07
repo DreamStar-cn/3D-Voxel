@@ -1,0 +1,120 @@
+{
+	"author": "Dream Star",
+	"parent": "minecraft:block/template_icicle",
+	"ambientocclusion": true,
+	"textures": {
+		"cross": "minecraft:block/icicle_base",
+		"top": "minecraft:block/icicle_top"
+	},
+	"elements": [
+		{
+			"from": [ 5, 0, 5 ],
+			"to": [ 11, 2, 11 ],
+			"shade_direction_override": "up",
+			"faces": {
+				"north": { "uv": [ 5, 14, 11, 16 ], "texture": "#cross" },
+				"east":  { "uv": [ 5, 14, 11, 16 ], "texture": "#cross" },
+				"south": { "uv": [ 5, 14, 11, 16 ], "texture": "#cross" },
+				"west":  { "uv": [ 5, 14, 11, 16 ], "texture": "#cross" },
+				"down":  { "uv": [ 5, 5, 11, 11 ], "texture": "#top", "cullface": "down" }
+			}
+		},
+		{
+			"from": [ 12, 0, 3 ],
+			"to": [ 13, 2, 4 ],
+			"shade_direction_override": "up",
+			"faces": {
+				"north": { "uv": [ 3, 14, 4, 16 ], "texture": "#cross" },
+				"east":  { "uv": [ 3, 14, 4, 16 ], "texture": "#cross" },
+				"south": { "uv": [ 3, 14, 4, 16 ], "texture": "#cross" },
+				"west":  { "uv": [ 3, 14, 4, 16 ], "texture": "#cross" },
+				"down":  { "uv": [ 3, 15, 4, 16 ], "texture": "#cross", "cullface": "down" }
+			}
+		},
+		{
+			"from": [ 5, 2, 3 ],
+			"to": [ 13, 4, 11 ],
+			"shade_direction_override": "up",
+			"faces": {
+				"north": { "uv": [ 3, 12, 11, 14 ], "texture": "#cross" },
+				"east":  { "uv": [ 3, 12, 11, 14 ], "texture": "#cross" },
+				"south": { "uv": [ 3, 12, 11, 14 ], "texture": "#cross" },
+				"west":  { "uv": [ 3, 12, 11, 14 ], "texture": "#cross" },
+				"down":  { "uv": [ 5, 5, 13, 13 ], "texture": "#top" }
+			}
+		},
+		{
+			"from": [ 5, 4, 2 ],
+			"to": [ 14, 10, 11 ],
+			"shade_direction_override": "up",
+			"faces": {
+				"north": { "uv": [ 2, 6, 11, 12 ], "texture": "#cross" },
+				"east":  { "uv": [ 2, 6, 11, 12 ], "texture": "#cross" },
+				"south": { "uv": [ 2, 6, 11, 12 ], "texture": "#cross" },
+				"west":  { "uv": [ 2, 6, 11, 12 ], "texture": "#cross" },
+				"down":  { "uv": [ 5, 5, 14, 14 ], "texture": "#top" }
+			}
+		},
+		{
+			"from": [ 4, 10, 2 ],
+			"to": [ 14, 11, 12 ],
+			"shade_direction_override": "up",
+			"faces": {
+				"north": { "uv": [ 2, 5, 12, 6 ], "texture": "#cross" },
+				"east":  { "uv": [ 2, 5, 12, 6 ], "texture": "#cross" },
+				"south": { "uv": [ 2, 5, 12, 6 ], "texture": "#cross" },
+				"west":  { "uv": [ 2, 5, 12, 6 ], "texture": "#cross" },
+				"down":  { "uv": [ 4, 4, 14, 14 ], "texture": "#top" }
+			}
+		},
+		{
+			"from": [ 4, 11, 1 ],
+			"to": [ 15, 14, 12 ],
+			"shade_direction_override": "up",
+			"faces": {
+				"north": { "uv": [ 1, 2, 12, 5 ], "texture": "#cross" },
+				"east":  { "uv": [ 1, 2, 12, 5 ], "texture": "#cross" },
+				"south": { "uv": [ 1, 2, 12, 5 ], "texture": "#cross" },
+				"west":  { "uv": [ 1, 2, 12, 5 ], "texture": "#cross" },
+				"down":  { "uv": [ 4, 4, 15, 15 ], "texture": "#top" }
+			}
+		},
+		{
+			"from": [ 2, 11, 13 ],
+			"to": [ 3, 13, 14 ],
+			"shade_direction_override": "up",
+			"faces": {
+				"north": { "uv": [ 13, 3, 14, 5 ], "texture": "#cross" },
+				"east":  { "uv": [ 13, 3, 14, 5 ], "texture": "#cross" },
+				"south": { "uv": [ 13, 3, 14, 5 ], "texture": "#cross" },
+				"west":  { "uv": [ 13, 3, 14, 5 ], "texture": "#cross" },
+				"down":  { "uv": [ 13, 4, 14, 5 ], "texture": "#cross" }
+			}
+		},
+		{
+			"from": [ 1, 13, 13 ],
+			"to": [ 3, 14, 15 ],
+			"shade_direction_override": "up",
+			"faces": {
+				"north": { "uv": [ 13, 2, 15, 3 ], "texture": "#cross" },
+				"east":  { "uv": [ 13, 2, 15, 3 ], "texture": "#cross" },
+				"south": { "uv": [ 13, 2, 15, 3 ], "texture": "#cross" },
+				"west":  { "uv": [ 13, 2, 15, 3 ], "texture": "#cross" },
+				"down":  { "uv": [ 13, 1, 15, 3 ], "texture": "#cross" }
+			}
+		},
+		{
+			"from": [ 1, 14, 1 ],
+			"to": [ 15, 16, 15 ],
+			"shade_direction_override": "up",
+			"faces": {
+				"north": { "uv": [ 1, 0, 15, 2 ], "texture": "#cross" },
+				"east":  { "uv": [ 1, 0, 15, 2 ], "texture": "#cross" },
+				"south": { "uv": [ 1, 0, 15, 2 ], "texture": "#cross" },
+				"west":  { "uv": [ 1, 0, 15, 2 ], "texture": "#cross" },
+				"up":    { "uv": [ 1, 1, 15, 15 ], "texture": "#top", "cullface": "up" },
+				"down":  { "uv": [ 1, 1, 15, 15 ], "texture": "#top" }
+			}
+		}
+	]
+}
