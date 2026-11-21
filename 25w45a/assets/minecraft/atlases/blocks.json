@@ -20,8 +20,9 @@
 			"resource": "minecraft:entity/enchanting_table_book"
 		},
 		{
-			"type": "minecraft:single",
-			"resource": "minecraft:entity/chest/normal"
+			"type": "minecraft:directory",
+			"prefix": "entity/chest/",
+			"source": "entity/chest"
 		},
 		{
 			"type": "minecraft:single",

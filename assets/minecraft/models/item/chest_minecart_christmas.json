@@ -1,0 +1,7 @@
+{
+	"author": "Dream Star",
+	"parent": "minecraft:item/template_chest_minecart",
+	"textures": {
+		"chest": "minecraft:entity/chest/christmas"
+	}
+}

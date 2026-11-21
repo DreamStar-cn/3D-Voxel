@@ -2,8 +2,7 @@
 	"author": "Dream Star",
 	"parent": "minecraft:item/minecart",
 	"textures": {
-		"minecart": "minecraft:entity/minecart/minecart",
-		"chest": "minecraft:entity/chest/normal"
+		"minecart": "minecraft:entity/minecart/minecart"
 	},
 	"elements": [
 		{

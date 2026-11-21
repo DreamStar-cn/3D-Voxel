@@ -67,8 +67,9 @@
 			"source": "entity/boat"
 		},
 		{
-			"type": "minecraft:single",
-			"resource": "minecraft:entity/chest/normal"
+			"type": "minecraft:directory",
+			"prefix": "entity/chest/",
+			"source": "entity/chest"
 		},
 		{
 			"type": "minecraft:directory",
