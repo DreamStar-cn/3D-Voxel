@@ -1,0 +1,104 @@
+{
+	"author": "Dream Star",
+	"parent": "minecraft:block/crop",
+	"textures": {
+		"crop": "minecraft:block/nether_wart_stage2"
+	},
+	"elements": [
+		{
+			"from": [ 1, 0, 2 ],
+			"to": [ 5, 13, 6 ],
+			"faces": {
+				"north": { "uv": [ 2, 2, 6, 15 ], "texture": "#crop" },
+				"east":  { "uv": [ 2, 2, 6, 15 ], "texture": "#crop" },
+				"south": { "uv": [ 2, 2, 6, 15 ], "texture": "#crop" },
+				"west":  { "uv": [ 2, 2, 6, 15 ], "texture": "#crop" },
+				"up":    { "uv": [ 2, 4, 6, 8 ], "texture": "#crop" }
+			}
+		},
+		{
+			"from": [ -0.999, 8.001, 1.001 ],
+			"to": [ 0, 10.999, 6.999 ],
+			"faces": {
+				"north": { "uv": [ 7, 4, 8, 7 ], "texture": "#crop", "cullface": "west" },
+				"south": { "uv": [ 0, 4, 1, 7 ], "texture": "#crop", "cullface": "west" },
+				"west":  { "uv": [ 1, 4, 7, 7 ], "texture": "#crop", "cullface": "west" },
+				"up":    { "uv": [ 1, 4, 7, 5 ], "rotation": 90, "texture": "#crop", "cullface": "west" },
+				"down":  { "uv": [ 7, 6, 1, 7 ], "rotation": 90, "texture": "#crop", "cullface": "west" }
+			}
+		},
+		{
+			"from": [ 0, 7, 1 ],
+			"to": [ 1, 12, 7 ],
+			"faces": {
+				"north": { "uv": [ 6, 3, 7, 8 ], "texture": "#crop" },
+				"south": { "uv": [ 1, 3, 2, 8 ], "texture": "#crop" },
+				"west":  { "uv": [ 1, 3, 7, 8 ], "texture": "#crop", "cullface": "west" },
+				"up":    { "uv": [ 1, 3, 7, 4 ], "rotation": 90, "texture": "#crop" },
+				"down":  { "uv": [ 7, 7, 1, 8 ], "rotation": 90, "texture": "#crop" }
+			}
+		},
+		{
+			"from": [ 0, 8, 0 ],
+			"to": [ 6, 11, 1 ],
+			"faces": {
+				"north": { "uv": [ 1, 4, 7, 7 ], "texture": "#crop", "cullface": "north" },
+				"east":  { "uv": [ 7, 4, 8, 7 ], "texture": "#crop" },
+				"west":  { "uv": [ 0, 4, 1, 7 ], "texture": "#crop", "cullface": "west" },
+				"up":    { "uv": [ 7, 4, 1, 5 ], "texture": "#crop" },
+				"down":  { "uv": [ 7, 6, 1, 7 ], "texture": "#crop" }
+			}
+		},
+		{
+			"from": [ 1, 7, 1 ],
+			"to": [ 5, 12, 2 ],
+			"faces": {
+				"north": { "uv": [ 2, 3, 6, 8 ], "texture": "#crop" },
+				"up":    { "uv": [ 6, 3, 2, 4 ], "texture": "#crop" },
+				"down":  { "uv": [ 6, 7, 2, 8 ], "texture": "#crop" }
+			}
+		},
+		{
+			"from": [ 1, 7, 6 ],
+			"to": [ 5, 12, 7 ],
+			"faces": {
+				"south": { "uv": [ 2, 3, 6, 8 ], "texture": "#crop" },
+				"up":    { "uv": [ 2, 3, 6, 4 ], "texture": "#crop" },
+				"down":  { "uv": [ 2, 7, 6, 8 ], "texture": "#crop" }
+			}
+		},
+		{
+			"from": [ 0, 8, 7 ],
+			"to": [ 6, 11, 8 ],
+			"faces": {
+				"east":  { "uv": [ 0, 4, 1, 7 ], "texture": "#crop" },
+				"south": { "uv": [ 1, 4, 7, 7 ], "texture": "#crop" },
+				"west":  { "uv": [ 7, 4, 8, 7 ], "texture": "#crop", "cullface": "west" },
+				"up":    { "uv": [ 1, 4, 7, 5 ], "texture": "#crop" },
+				"down":  { "uv": [ 1, 6, 7, 7 ], "texture": "#crop" }
+			}
+		},
+		{
+			"from": [ 5, 7, 1 ],
+			"to": [ 6, 12, 7 ],
+			"faces": {
+				"north": { "uv": [ 1, 3, 2, 8 ], "texture": "#crop" },
+				"east":  { "uv": [ 1, 3, 7, 8 ], "texture": "#crop" },
+				"south": { "uv": [ 6, 3, 7, 8 ], "texture": "#crop" },
+				"up":    { "uv": [ 7, 3, 1, 4 ], "rotation": 90, "texture": "#crop" },
+				"down":  { "uv": [ 1, 7, 7, 8 ], "rotation": 90, "texture": "#crop" }
+			}
+		},
+		{
+			"from": [ 6, 8, 1 ],
+			"to": [ 7, 11, 7 ],
+			"faces": {
+				"north": { "uv": [ 0, 4, 1, 7 ], "texture": "#crop" },
+				"east":  { "uv": [ 1, 4, 7, 7 ], "texture": "#crop" },
+				"south": { "uv": [ 7, 4, 8, 7 ], "texture": "#crop" },
+				"up":    { "uv": [ 7, 4, 1, 5 ], "rotation": 90, "texture": "#crop" },
+				"down":  { "uv": [ 1, 6, 7, 7 ], "rotation": 90, "texture": "#crop" }
+			}
+		}
+	]
+}

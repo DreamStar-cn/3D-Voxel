@@ -1,0 +1,57 @@
+{
+	"author": "Dream Star",
+	"textureSize": [ 64, 64 ],
+	"models": [
+		{
+			"part": "bar",
+			"id": "bar",
+			"invertAxis": "xy",
+			"translate": [ 0, -24, 0 ],
+			"boxes": [
+				{ "coordinates": [ -10, 66, -1, 20, 2, 2 ], "textureOffset": [ 0, 42 ] },
+				{
+					"coordinates": [ -3, 65.75, -1.25, 2, 2.5, 2.5 ],
+					"uvNorth": [ 13, 44, 15, 46 ],
+					"uvEast":  [ 13, 42, 14, 43 ],
+					"uvSouth": [ 31, 44, 33, 46 ],
+					"uvWest":  [ 14, 42, 15, 43 ],
+					"uvUp":    [ 15, 44, 13, 42 ],
+					"uvDown":  [ 35, 42, 33, 44 ]
+				},
+				{
+					"coordinates": [ 1, 65.75, -1.25, 2, 2.5, 2.5 ],
+					"uvNorth": [ 9, 44, 11, 46 ],
+					"uvEast":  [ 9, 42, 10, 43 ],
+					"uvSouth": [ 35, 44, 37, 46 ],
+					"uvWest":  [ 10, 42, 11, 43 ],
+					"uvUp":    [ 11, 44, 9, 42 ],
+					"uvDown":  [ 31, 42, 29, 44 ]
+				}
+			]
+		},
+		{
+			"part": "root",
+			"id": "root",
+			"invertAxis": "xy",
+			"translate": [ 0, -24, 0 ]
+		},
+		{
+			"part": "pole",
+			"id": "pole",
+			"invertAxis": "xy",
+			"translate": [ 0, -24, 0 ],
+			"boxes": [
+				{ "coordinates": [ -1, 24, -1, 2, 42, 2 ], "textureOffset": [ 44, 0 ] },
+				{
+					"coordinates": [ -1.249, 63, -1.249, 2.498, 3, 2.498 ],
+					"uvNorth": [ 46, 2, 48, 5 ],
+					"uvEast":  [ 44, 2, 46, 5 ],
+					"uvSouth": [ 50, 2, 52, 5 ],
+					"uvWest":  [ 48, 2, 50, 5 ],
+					"uvUp":    [ 49, 3, 48, 2 ],
+					"uvDown":  [ 49, 4, 48, 5 ]
+				}
+			]
+		}
+	]
+}

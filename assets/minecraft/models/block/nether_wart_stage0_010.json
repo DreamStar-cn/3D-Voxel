@@ -1,0 +1,64 @@
+{
+	"author": "Dream Star",
+	"parent": "minecraft:block/crop",
+	"textures": {
+		"crop": "minecraft:block/nether_wart_stage0"
+	},
+	"elements": [
+		{
+			"from": [ 2, 0, 3 ],
+			"to": [ 5, 5, 6 ],
+			"faces": {
+				"north": { "uv": [ 11, 10, 14, 15 ], "texture": "#crop" },
+				"east":  { "uv": [ 11, 10, 14, 15 ], "texture": "#crop" },
+				"south": { "uv": [ 11, 10, 14, 15 ], "texture": "#crop" },
+				"west":  { "uv": [ 11, 10, 14, 15 ], "texture": "#crop" },
+				"up":    { "uv": [ 11, 10, 14, 13 ], "texture": "#crop" }
+			}
+		},
+		{
+			"from": [ 1, 2, 3 ],
+			"to": [ 2, 4, 6 ],
+			"faces": {
+				"north": { "uv": [ 14, 11, 15, 13 ], "texture": "#crop" },
+				"south": { "uv": [ 10, 11, 11, 13 ], "texture": "#crop" },
+				"west":  { "uv": [ 11, 11, 14, 13 ], "texture": "#crop" },
+				"up":    { "uv": [ 11, 11, 14, 12 ], "rotation": 90, "texture": "#crop" },
+				"down":  { "uv": [ 14, 12, 11, 13 ], "rotation": 90, "texture": "#crop" }
+			}
+		},
+		{
+			"from": [ 2, 2, 2 ],
+			"to": [ 5, 4, 3 ],
+			"faces": {
+				"north": { "uv": [ 11, 11, 14, 13 ], "texture": "#crop" },
+				"east":  { "uv": [ 14, 11, 15, 13 ], "texture": "#crop" },
+				"west":  { "uv": [ 10, 11, 11, 13 ], "texture": "#crop" },
+				"up":    { "uv": [ 14, 11, 11, 12 ], "texture": "#crop" },
+				"down":  { "uv": [ 14, 12, 11, 13 ], "texture": "#crop" }
+			}
+		},
+		{
+			"from": [ 2, 2, 6 ],
+			"to": [ 5, 4, 7 ],
+			"faces": {
+				"east":  { "uv": [ 10, 11, 11, 13 ], "texture": "#crop" },
+				"south": { "uv": [ 11, 11, 14, 13 ], "texture": "#crop" },
+				"west":  { "uv": [ 14, 11, 15, 13 ], "texture": "#crop" },
+				"up":    { "uv": [ 11, 11, 14, 12 ], "texture": "#crop" },
+				"down":  { "uv": [ 11, 12, 14, 13 ], "texture": "#crop" }
+			}
+		},
+		{
+			"from": [ 5, 2, 3 ],
+			"to": [ 6, 4, 6 ],
+			"faces": {
+				"north": { "uv": [ 10, 11, 11, 13 ], "texture": "#crop" },
+				"east":  { "uv": [ 11, 11, 14, 13 ], "texture": "#crop" },
+				"south": { "uv": [ 14, 11, 15, 13 ], "texture": "#crop" },
+				"up":    { "uv": [ 14, 11, 11, 12 ], "rotation": 90, "texture": "#crop" },
+				"down":  { "uv": [ 11, 12, 14, 13 ], "rotation": 90, "texture": "#crop" }
+			}
+		}
+	]
+}
