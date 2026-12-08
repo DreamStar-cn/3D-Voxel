@@ -1,4 +1,5 @@
 {
+	"author": "Dream Star",
 	"condition": "!( date.today.month == 12 & date.today.day >= 24 & date.today.day <= 26 )",
 	"fallback": "assets/minecraft/models/item/chest_minecart_christmas.json"
 }

@@ -1,4 +1,5 @@
 {
+	"author": "Dream Star",
 	"condition": "glowingOre.glowingOre & glowingOre.glowingCopperOre",
 	"fallback": "assets/minecraft/models/block/copper_ore_unglowing.json"
 }

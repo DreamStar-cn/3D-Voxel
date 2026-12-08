@@ -2,10 +2,10 @@
 	"author": "Dream Star",
 	"pack": {
 		"description": "§fBy Dream Star\n§a1.20.2 ~ 26.3",
-		"pack_format": 102,
-		"supported_formats": [ 16, 102 ],
+		"pack_format": 104,
+		"supported_formats": [ 16, 104 ],
 		"min_format": [ 16, 0 ],
-		"max_format": [ 102, 0 ]
+		"max_format": [ 104, 0 ]
 	},
 	"overlays": {
 		"entries": [
@@ -13,55 +13,55 @@
 				"directory": "24w33a",
 				"formats": [ 35, 64 ],
 				"min_format": [ 35, 0 ],
-				"max_format": [ 102, 0 ]
+				"max_format": [ 104, 0 ]
 			},
 			{
 				"directory": "25w16a",
 				"formats": [ 57, 64 ],
 				"min_format": [ 57, 0 ],
-				"max_format": [ 102, 0 ]
+				"max_format": [ 104, 0 ]
 			},
 			{
 				"directory": "25w45a",
-				"formats": [ 73, 102 ],
+				"formats": [ 73, 104 ],
 				"min_format": [ 73, 0 ],
-				"max_format": [ 102, 0 ]
+				"max_format": [ 104, 0 ]
 			},
 			{
 				"directory": "25w46a",
-				"formats": [ 74, 102 ],
+				"formats": [ 74, 104 ],
 				"min_format": [ 74, 0 ],
-				"max_format": [ 102, 0 ]
+				"max_format": [ 104, 0 ]
 			},
 			{
 				"directory": "26.1-snapshot-2",
-				"formats": [ 77, 102 ],
+				"formats": [ 77, 104 ],
 				"min_format": [ 77, 0 ],
-				"max_format": [ 102, 0 ]
+				"max_format": [ 104, 0 ]
 			},
 			{
 				"directory": "26.1-snapshot-7",
-				"formats": [ 81, 102 ],
+				"formats": [ 81, 104 ],
 				"min_format": [ 81, 0 ],
-				"max_format": [ 102, 0 ]
+				"max_format": [ 104, 0 ]
 			},
 			{
 				"directory": "26.2-snapshot-7",
-				"formats": [ 87, 102 ],
+				"formats": [ 87, 104 ],
 				"min_format": [ 87, 0 ],
-				"max_format": [ 102, 0 ]
+				"max_format": [ 104, 0 ]
 			},
 			{
 				"directory": "26.3-snapshot-4",
-				"formats": [ 92, 102 ],
+				"formats": [ 92, 104 ],
 				"min_format": [ 92, 0 ],
-				"max_format": [ 102, 0 ]
+				"max_format": [ 104, 0 ]
 			},
 			{
 				"directory": "26.4-snapshot-4",
-				"formats": [ 100, 102 ],
+				"formats": [ 100, 104 ],
 				"min_format": [ 100, 1 ],
-				"max_format": [ 102, 0 ]
+				"max_format": [ 104, 0 ]
 			}
 		]
 	}
