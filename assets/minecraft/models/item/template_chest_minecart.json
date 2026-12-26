@@ -1,9 +1,6 @@
 {
 	"author": "Dream Star",
 	"parent": "minecraft:item/minecart",
-	"textures": {
-		"minecart": "minecraft:entity/minecart"
-	},
 	"elements": [
 		{
 			"from": [ 0, 3, -2 ],

@@ -2,7 +2,6 @@
 	"author": "Dream Star",
 	"parent": "minecraft:item/chest_minecart",
 	"textures": {
-		"minecart": "minecraft:entity/minecart",
 		"back": "minecraft:block/command_block_back",
 		"front": "minecraft:block/command_block_front",
 		"side": "minecraft:block/command_block_side"

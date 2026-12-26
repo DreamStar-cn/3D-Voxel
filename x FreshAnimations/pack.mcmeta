@@ -1,10 +1,10 @@
 {
 	"author": "Dream Star",
 	"pack": {
-		"description": "§fBy Dream Star\n§a1.20.2 ~ 26.3",
-		"pack_format": 102,
-		"supported_formats": [ 16, 102 ],
+		"description": "§fBy Dream Star\n§a1.20.2 ~ 26.4.1",
+		"pack_format": 104,
+		"supported_formats": [ 16, 104 ],
 		"min_format": [ 16, 0 ],
-		"max_format": [ 102, 0 ]
+		"max_format": [ 104, 0 ]
 	}
 }
